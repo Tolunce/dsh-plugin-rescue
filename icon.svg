@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="pr-rescue-ring-a" x1="6" y1="6" x2="30" y2="30" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#63b8ff"/>
+      <stop offset="1" stop-color="#3963e6"/>
+    </linearGradient>
+  </defs>
+  <circle cx="18" cy="18" r="11.6" stroke="url(#pr-rescue-ring-a)" stroke-width="4.1"/>
+  <path d="M18 12.7V22.2" stroke="#2c5bc9" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M13.6 18.1L18 22.5L22.4 18.1" stroke="#2c5bc9" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M10.1 7.6C8.9 8.4 7.9 9.4 7 10.5" stroke="#9ed5ff" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="M25.9 28.4C27.1 27.6 28.1 26.6 29 25.5" stroke="#6d8cf2" stroke-width="1.7" stroke-linecap="round"/>
+</svg>

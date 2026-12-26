@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Plugin rescue",
+    "description": "After a DSH update, checks installed plugins for compatibility, finds newer compatible releases or functionally similar alternatives from the public community catalog, and downloads integrity-verified packages into a separate folder without changing your profile."
+  }
+}
